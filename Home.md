@@ -31,8 +31,11 @@ You need to create a virtual environment 'srnn' with conda. Then install the dep
 ## Download the CAD-120 dataset according to http://pr.cs.cornell.edu/humanactivities/data.php
 ## Create the ROS workspace and clone my codes
 $ mkdir -p rnn/src && cd rnn
+
 $ catkin_make
+
 $ source devel/setup.bash
+
 ## Run the codes:
 First of all, you need to run the readData.py and generate the grount_truth_test_data file.
 
